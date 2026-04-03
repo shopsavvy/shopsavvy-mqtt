@@ -1,0 +1,28 @@
+{
+  "name": "shopsavvy-mqtt",
+  "version": "1.0.0",
+  "description": "MQTT bridge for ShopSavvy price data",
+  "main": "dist/bridge.js",
+  "scripts": {
+    "start": "bun run src/bridge.ts",
+    "dev": "bun run --watch src/bridge.ts",
+    "build": "bun build src/bridge.ts --outdir dist --target node",
+    "test": "bun test"
+  },
+  "keywords": ["shopsavvy", "mqtt", "iot", "price-data", "home-automation", "smart-home"],
+  "author": "ShopSavvy by Monolith Technologies, Inc.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shopsavvy/shopsavvy-mqtt"
+  },
+  "homepage": "https://shopsavvy.com/data",
+  "dependencies": {
+    "@shopsavvy/sdk": "^1.0.2",
+    "mqtt": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.0.0",
+    "typescript": "^5.0.0"
+  }
+}
